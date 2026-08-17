@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-17T20:41:56Z",
+  "_captured_run_id": "r_5c4a90e1ce904d76af511b5360bf6dca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC DISCRIM data=iris method=Normal pool=Test",
+    "NOTE: Resubstitution Error Rate: 0.0000",
+    "NOTE: PROC CANDISC data=iris ncan=None prefix=Can",
+    "NOTE: PROC PRINT completed: 100 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

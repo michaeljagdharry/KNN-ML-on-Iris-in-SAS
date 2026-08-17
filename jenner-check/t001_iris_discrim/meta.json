@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_iris_discrim",
+  "source_file": "Iris - LDA.sas",
+  "source_blob_sha": "6df06f686f7ffb734d5cafdace494a5ac08e3919",
+  "source_commit": "0d2fd3dfcd455cf641322728b4d6845c308976a2",
+  "notes": "Discriminant-analysis pipeline on the repo's own Iris data (iris_train.dat/iris_test.dat): PROC DISCRIM run four ways (parametric LDA/QDA via pool=test, then nonparametric k=5/10/15), plus PROC CANDISC + PROC PRINT. Adapted by inlining the shipped iris_train.dat/iris_test.dat as DATALINES (replacing the two hardcoded 'infile \"/folders/myfolders/...\"' absolute paths, which don't exist outside the author's SAS Studio session) so the script is fully self-contained; all PROC logic, options, and titles are unchanged from the original. options obs=100 truncates the 135-row training set to 100 rows (class split becomes 45/45/10 instead of 45/45/45) -- this is the standard bundle row cap, not a defect in the adaptation."
+}
